@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets and trained models
+dataset/
+dataset_train/
+models/
+*.h5
+*.keras
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
